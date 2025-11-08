@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+application:
+  security:
+    jwt:
+      secret-key: zr4QknBFRruVppRITQ3pj6slFIq1l+5OrmtUO7DKqPo=
+      expiration: 86400000
+      refresh-token:
+        expiration: 604800000
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/tokensecurity
+    username: root
+    password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+    show-sql: true
